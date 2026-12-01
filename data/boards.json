@@ -836,7 +836,7 @@
  },
  "Michigan Medicine (Ann Arbor)": {
   "ats": "none",
-  "detected": "2026-11-27",
+  "detected": "2026-12-01",
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.uofmhealth.org/",
   "v": 2
  },
